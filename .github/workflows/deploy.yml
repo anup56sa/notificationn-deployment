@@ -38,7 +38,7 @@ jobs:
       - name: Checkout Deployment Repo
         uses: actions/checkout@v4
         with:
-          repository: wezva-fintech/notification-deployment
+          repository: aup56sa/notification-deployment
           ref: main
           token: ${{ secrets.GH_PAT }}
 
